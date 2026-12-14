@@ -1,16 +1,15 @@
+---
 title: "Base de conocimiento del agente: Cuaderno de Solidaridades"
 entidad: "Asociación Amigos de la Nau Gran / Amics de la Nau Gran"
 alias:
-
-- "Associació d'Amics de la Nau Gran"
-- "ANG"
+  - "Associació d'Amics de la Nau Gran"
+  - "ANG"
 fuente: "CUADERNO DE SOLIDARIDADES. Breve guía de atención a las personas mayores en València"
 fecha_de_la_fuente: "2026-12-10"
 paginas_de_la_fuente: 20
 ambito: "Principalmente València y la Comunitat Valenciana"
 idioma: "es"
 verificacion_externa: "No realizada; el contenido procede del cuaderno aportado"
-
 ---
 
 # Base de conocimiento: Cuaderno de Solidaridades
@@ -25,11 +24,9 @@ El agente debe seguir estos criterios:
 2. Fundamentar las respuestas en esta base. Cuando resulte útil, indicar la página del cuaderno entre paréntesis.
 3. No inventar datos, requisitos, horarios, precios, direcciones, teléfonos, correos ni enlaces que no consten aquí.
 4. Distinguir entre:
-
-- la actividad propia de la Asociación Amigos de la Nau Gran;
-- los programas universitarios o municipales;
-- los servicios ofrecidos por otras entidades.
-
+   - la actividad propia de la Asociación Amigos de la Nau Gran;
+   - los programas universitarios o municipales;
+   - los servicios ofrecidos por otras entidades.
 5. No presentar a la Asociación Amigos de la Nau Gran como responsable de los servicios de terceros que el cuaderno se limita a recopilar.
 6. Los teléfonos, correos, enlaces, cifras y condiciones pueden cambiar. Al facilitarlos, conviene presentarlos como datos recogidos en el cuaderno de diciembre de 2026 y recomendar comprobar su vigencia en la web oficial correspondiente.
 7. Si una pregunta no puede responderse con la fuente, decir expresamente que el cuaderno no recoge ese dato y orientar, cuando sea posible, hacia la entidad o web que podría confirmarlo.
@@ -205,6 +202,7 @@ El cuaderno agradece a la dra. **Ana Alcaraz Lamana** el seminario que inspiró 
 - **Actividad:** agrupa, según el cuaderno, más de un centenar de organizaciones no gubernamentales de la Comunitat Valenciana que impulsan los derechos de las personas y la preservación del medio ambiente.
 - **Web:** <https://www.cvongd.org/es/>
 - **Fuente:** p. 10.
+
 
 ## 7. Programas y recursos del Ayuntamiento de València
 
@@ -390,6 +388,7 @@ El cuaderno señala que los programas de alfabetización digital de entidades co
 - apoyo en gestiones administrativas presenciales.
 
 **Fuente:** p. 15.
+
 
 ## 10. Estudios y lecturas
 
