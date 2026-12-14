@@ -370,7 +370,7 @@
       <details class="about">
         <summary data-i18n="aboutTitle">Sobre este assistent</summary>
         <p data-i18n="aboutText">Respon a partir del quadern. És una guia orientativa i no exhaustiva; no substituïx l’atenció professional ni és un servici d’emergència.</p>
-        <p data-i18n="aboutPrivacy">No escrigues dades personals innecessàries. Les converses no es guarden en este navegador.</p>
+        <p data-i18n="aboutPrivacy">No escrigues dades personals innecessàries. L’aplicació no utilitza cap base de dades i el navegador no conserva l’historial.</p>
       </details>
     </aside>
 
@@ -389,7 +389,7 @@
         </div>
       </div>
 
-      <p class="connection-note" id="connection-note" data-i18n="connectionNote">Connexió pendent. Per activar l’assistent, afig l’URL del Worker a API_URL dins d’index.html.</p>
+      <p class="connection-note" id="connection-note" data-i18n="connectionNote">Connexió pendent. Obri l’assistent des de l’adreça pública del Worker.</p>
 
       <div class="messages" id="messages" role="log" aria-live="polite" aria-relevant="additions text">
         <section class="welcome" id="welcome">
@@ -445,14 +445,18 @@
     "use strict";
 
     /*
-      CONFIGURACIÓ DEL WORKER
-      Escriu ací l’URL base del Worker o l’endpoint complet /api/chat.
-      Exemple: "https://el-meu-worker.workers.dev"
+      El web i l’API comparteixen Worker i origen. Per utilitzar una API
+      externa, es pot definir window.NAUGRAN_API_URL abans d’este script
+      amb l’URL base del Worker o amb l’endpoint complet /api/chat.
 
-      El Worker és qui llegeix conocimiento.md; el navegador només envia
-      { sessio, pregunta, idioma } i mostra la resposta.
+      El navegador només envia { sessio, pregunta, idioma }; mai rep
+      la clau del model ni altres credencials privades.
     */
-    const API_URL = window.NAUGRAN_API_URL || "";
+    const API_URL = window.NAUGRAN_API_URL || (
+      ["https:", "http:"].includes(window.location.protocol)
+        ? window.location.origin
+        : ""
+    );
 
     const translations = {
       ca: {
@@ -466,10 +470,10 @@
         associationLink: "Web de l’associació",
         aboutTitle: "Sobre este assistent",
         aboutText: "Respon a partir del quadern. És una guia orientativa i no exhaustiva; no substituïx l’atenció professional ni és un servici d’emergència.",
-        aboutPrivacy: "No escrigues dades personals innecessàries. Les converses no es guarden en este navegador.",
+        aboutPrivacy: "No escrigues dades personals innecessàries. L’aplicació no utilitza cap base de dades i el navegador no conserva l’historial.",
         chatLabel: "Conversa",
         newChat: "Nova conversa",
-        connectionNote: "Connexió pendent. Per activar l’assistent, afig l’URL del Worker a API_URL dins d’index.html.",
+        connectionNote: "Connexió pendent. Obri l’assistent des de l’adreça pública del Worker.",
         welcomeTitle: "Com et puc ajudar?",
         welcomeText: "Pots preguntar-me sobre l’associació, la Nau Gran, el voluntariat o els recursos recollits al quadern.",
         suggestionsTitle: "Preguntes per començar",
@@ -501,10 +505,10 @@
         associationLink: "Web de la asociación",
         aboutTitle: "Sobre este asistente",
         aboutText: "Responde a partir del cuaderno. Es una guía orientativa y no exhaustiva; no sustituye la atención profesional ni es un servicio de emergencia.",
-        aboutPrivacy: "No escribas datos personales innecesarios. Las conversaciones no se guardan en este navegador.",
+        aboutPrivacy: "No escribas datos personales innecesarios. La aplicación no utiliza ninguna base de datos y el navegador no conserva el historial.",
         chatLabel: "Conversación",
         newChat: "Nueva conversación",
-        connectionNote: "Conexión pendiente. Para activar el asistente, añade la URL del Worker en API_URL dentro de index.html.",
+        connectionNote: "Conexión pendiente. Abre el asistente desde la dirección pública del Worker.",
         welcomeTitle: "¿Cómo puedo ayudarte?",
         welcomeText: "Puedes preguntarme sobre la asociación, la Nau Gran, el voluntariado o los recursos recogidos en el cuaderno.",
         suggestionsTitle: "Preguntas para empezar",
@@ -801,4 +805,3 @@
   </script>
 </body>
 </html>
-
